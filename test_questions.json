@@ -1,0 +1,162 @@
+[
+    {
+        "question": "Air apa yang digunakan untuk mencuci?",
+        "expected_tag": "air_bersih",
+        "type": "exact"
+    },
+    {
+        "question": "Air PAM atau air sumur?",
+        "expected_tag": "air_bersih",
+        "type": "exact"
+    },
+    {
+        "question": "Deterjen apa yang digunakan?",
+        "expected_tag": "deterjen",
+        "type": "exact"
+    },
+    {
+        "question": "Sabun apa untuk mencuci seragam?",
+        "expected_tag": "deterjen",
+        "type": "exact"
+    },
+    {
+        "question": "Boleh pakai pewangi?",
+        "expected_tag": "larangan_pewangi",
+        "type": "exact"
+    },
+    {
+        "question": "Apakah diperbolehkan menggunakan pelembut?",
+        "expected_tag": "larangan_pewangi",
+        "type": "exact"
+    },
+    {
+        "question": "Berapa lama rendam seragam?",
+        "expected_tag": "perendaman",
+        "type": "exact"
+    },
+    {
+        "question": "Lama perendaman berapa menit?",
+        "expected_tag": "perendaman",
+        "type": "exact"
+    },
+    {
+        "question": "Bagaimana cara menjemur yang benar?",
+        "expected_tag": "penjemuran",
+        "type": "exact"
+    },
+    {
+        "question": "Jemur di matahari atau teduh?",
+        "expected_tag": "penjemuran",
+        "type": "exact"
+    },
+    {
+        "question": "Bagaimana cara membawa ke pabrik?",
+        "expected_tag": "bawa_ke_pabrik",
+        "type": "exact"
+    },
+    {
+        "question": "Pakai apa membawa seragam?",
+        "expected_tag": "bawa_ke_pabrik",
+        "type": "exact"
+    },
+    {
+        "question": "Apakah harus disetrika?",
+        "expected_tag": "setrika",
+        "type": "exact"
+    },
+    {
+        "question": "Boleh menyetrika seragam?",
+        "expected_tag": "setrika",
+        "type": "exact"
+    },
+    {
+        "question": "Halo",
+        "expected_tag": "salam",
+        "type": "exact"
+    },
+    {
+        "question": "Air yang bagus untuk cuci seragam apa ya?",
+        "expected_tag": "air_bersih",
+        "type": "similar"
+    },
+    {
+        "question": "Sabun cuci yang cocok untuk seragam?",
+        "expected_tag": "deterjen",
+        "type": "similar"
+    },
+    {
+        "question": "Parfum atau pelembut boleh dipakai tidak?",
+        "expected_tag": "larangan_pewangi",
+        "type": "similar"
+    },
+    {
+        "question": "Tempat untuk mencuci seragam pakai apa?",
+        "expected_tag": "wadah_cuci",
+        "type": "similar"
+    },
+    {
+        "question": "Bisa nggak cuci seragam bareng baju rumah?",
+        "expected_tag": "jangan_campur",
+        "type": "similar"
+    },
+    {
+        "question": "Jemurnya pakai gantungan atau gimana?",
+        "expected_tag": "jemuran",
+        "type": "similar"
+    },
+    {
+        "question": "Apa seragam kotor harus dipisahkan dari baju lain?",
+        "expected_tag": "pisahkan_seragam",
+        "type": "similar"
+    },
+    {
+        "question": "Direndam berapa lama seragamnya?",
+        "expected_tag": "perendaman",
+        "type": "similar"
+    },
+    {
+        "question": "Bagian seragam yang kotor harus gimana?",
+        "expected_tag": "cara_gosok",
+        "type": "similar"
+    },
+    {
+        "question": "Bilasnya sampai bersih atau bagaimana?",
+        "expected_tag": "bilasan",
+        "type": "similar"
+    },
+    {
+        "question": "Setelah dicuci dijemur di bawah sinar matahari ya?",
+        "expected_tag": "penjemuran",
+        "type": "similar"
+    },
+    {
+        "question": "Setelah kering seragam disimpan dimana?",
+        "expected_tag": "penyimpanan",
+        "type": "similar"
+    },
+    {
+        "question": "Wajib pakai air panas nggak?",
+        "expected_tag": "air_panas",
+        "type": "similar"
+    },
+    {
+        "question": "Perlu disetrika atau tidak usah?",
+        "expected_tag": "setrika",
+        "type": "similar"
+    },
+    {
+        "question": "Cara bawa seragam ke pabrik bagaimana?",
+        "expected_tag": "bawa_ke_pabrik",
+        "type": "similar"
+    },
+    {
+        "question": "Boleh bawa seragam dalam keadaan masih basah?",
+        "expected_tag": "kondisi_bawa",
+        "type": "similar"
+    },
+    {
+        "question": "Seragam harus bebas dari rambut atau serpihan ya?",
+        "expected_tag": "kebersihan_seragam",
+        "type": "similar"
+    }
+]

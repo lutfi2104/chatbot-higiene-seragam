@@ -1,0 +1,278 @@
+{
+  "overall_metrics": {
+    "accuracy": 0.6875,
+    "precision": 0.6857142857142857,
+    "recall": 0.6875,
+    "f1_score": 0.6479166666666667
+  },
+  "by_type": {
+    "exact_match": {
+      "accuracy": 0.8,
+      "total": 15,
+      "correct": 12
+    },
+    "similar_questions": {
+      "accuracy": 0.5882352941176471,
+      "total": 17,
+      "correct": 10
+    }
+  },
+  "predictions": [
+    {
+      "question": "Air apa yang digunakan untuk mencuci?",
+      "expected": "air_bersih",
+      "predicted": "deterjen",
+      "confidence": 0.10684353604776353,
+      "type": "exact",
+      "correct": false
+    },
+    {
+      "question": "Air PAM atau air sumur?",
+      "expected": "air_bersih",
+      "predicted": "air_bersih",
+      "confidence": 0.09982910237969728,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Deterjen apa yang digunakan?",
+      "expected": "deterjen",
+      "predicted": "deterjen",
+      "confidence": 0.16108649430286673,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Sabun apa untuk mencuci seragam?",
+      "expected": "deterjen",
+      "predicted": "deterjen",
+      "confidence": 0.11509813520993437,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Boleh pakai pewangi?",
+      "expected": "larangan_pewangi",
+      "predicted": "larangan_pewangi",
+      "confidence": 0.10094547718523622,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Apakah diperbolehkan menggunakan pelembut?",
+      "expected": "larangan_pewangi",
+      "predicted": "larangan_pewangi",
+      "confidence": 0.09330279944895271,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Berapa lama rendam seragam?",
+      "expected": "perendaman",
+      "predicted": "salam",
+      "confidence": 0.07802959913267958,
+      "type": "exact",
+      "correct": false
+    },
+    {
+      "question": "Lama perendaman berapa menit?",
+      "expected": "perendaman",
+      "predicted": "salam",
+      "confidence": 0.08422516287230797,
+      "type": "exact",
+      "correct": false
+    },
+    {
+      "question": "Bagaimana cara menjemur yang benar?",
+      "expected": "penjemuran",
+      "predicted": "penjemuran",
+      "confidence": 0.11391615029752106,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Jemur di matahari atau teduh?",
+      "expected": "penjemuran",
+      "predicted": "penjemuran",
+      "confidence": 0.14896374799268253,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Bagaimana cara membawa ke pabrik?",
+      "expected": "bawa_ke_pabrik",
+      "predicted": "bawa_ke_pabrik",
+      "confidence": 0.1736895725553596,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Pakai apa membawa seragam?",
+      "expected": "bawa_ke_pabrik",
+      "predicted": "bawa_ke_pabrik",
+      "confidence": 0.1702805718532496,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Apakah harus disetrika?",
+      "expected": "setrika",
+      "predicted": "setrika",
+      "confidence": 0.13143655341615731,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Boleh menyetrika seragam?",
+      "expected": "setrika",
+      "predicted": "setrika",
+      "confidence": 0.11556060912155304,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Halo",
+      "expected": "salam",
+      "predicted": "salam",
+      "confidence": 0.15715039284688526,
+      "type": "exact",
+      "correct": true
+    },
+    {
+      "question": "Air yang bagus untuk cuci seragam apa ya?",
+      "expected": "air_bersih",
+      "predicted": "deterjen",
+      "confidence": 0.07916834327754775,
+      "type": "similar",
+      "correct": false
+    },
+    {
+      "question": "Sabun cuci yang cocok untuk seragam?",
+      "expected": "deterjen",
+      "predicted": "deterjen",
+      "confidence": 0.08422456523067781,
+      "type": "similar",
+      "correct": true
+    },
+    {
+      "question": "Parfum atau pelembut boleh dipakai tidak?",
+      "expected": "larangan_pewangi",
+      "predicted": "salam",
+      "confidence": 0.07696614141479784,
+      "type": "similar",
+      "correct": false
+    },
+    {
+      "question": "Tempat untuk mencuci seragam pakai apa?",
+      "expected": "wadah_cuci",
+      "predicted": "wadah_cuci",
+      "confidence": 0.10304512261460344,
+      "type": "similar",
+      "correct": true
+    },
+    {
+      "question": "Bisa nggak cuci seragam bareng baju rumah?",
+      "expected": "jangan_campur",
+      "predicted": "salam",
+      "confidence": 0.07950305852183445,
+      "type": "similar",
+      "correct": false
+    },
+    {
+      "question": "Jemurnya pakai gantungan atau gimana?",
+      "expected": "jemuran",
+      "predicted": "air_panas",
+      "confidence": 0.08366794716043414,
+      "type": "similar",
+      "correct": false
+    },
+    {
+      "question": "Apa seragam kotor harus dipisahkan dari baju lain?",
+      "expected": "pisahkan_seragam",
+      "predicted": "pisahkan_seragam",
+      "confidence": 0.1187207278337394,
+      "type": "similar",
+      "correct": true
+    },
+    {
+      "question": "Direndam berapa lama seragamnya?",
+      "expected": "perendaman",
+      "predicted": "salam",
+      "confidence": 0.08363936999797288,
+      "type": "similar",
+      "correct": false
+    },
+    {
+      "question": "Bagian seragam yang kotor harus gimana?",
+      "expected": "cara_gosok",
+      "predicted": "pisahkan_seragam",
+      "confidence": 0.08833737353417681,
+      "type": "similar",
+      "correct": false
+    },
+    {
+      "question": "Bilasnya sampai bersih atau bagaimana?",
+      "expected": "bilasan",
+      "predicted": "salam",
+      "confidence": 0.07846694966755523,
+      "type": "similar",
+      "correct": false
+    },
+    {
+      "question": "Setelah dicuci dijemur di bawah sinar matahari ya?",
+      "expected": "penjemuran",
+      "predicted": "penjemuran",
+      "confidence": 0.09553452124235294,
+      "type": "similar",
+      "correct": true
+    },
+    {
+      "question": "Setelah kering seragam disimpan dimana?",
+      "expected": "penyimpanan",
+      "predicted": "penyimpanan",
+      "confidence": 0.09191826967949474,
+      "type": "similar",
+      "correct": true
+    },
+    {
+      "question": "Wajib pakai air panas nggak?",
+      "expected": "air_panas",
+      "predicted": "air_panas",
+      "confidence": 0.1674674229973132,
+      "type": "similar",
+      "correct": true
+    },
+    {
+      "question": "Perlu disetrika atau tidak usah?",
+      "expected": "setrika",
+      "predicted": "setrika",
+      "confidence": 0.10628501256107177,
+      "type": "similar",
+      "correct": true
+    },
+    {
+      "question": "Cara bawa seragam ke pabrik bagaimana?",
+      "expected": "bawa_ke_pabrik",
+      "predicted": "bawa_ke_pabrik",
+      "confidence": 0.15255082911389042,
+      "type": "similar",
+      "correct": true
+    },
+    {
+      "question": "Boleh bawa seragam dalam keadaan masih basah?",
+      "expected": "kondisi_bawa",
+      "predicted": "kondisi_bawa",
+      "confidence": 0.10645161995702357,
+      "type": "similar",
+      "correct": true
+    },
+    {
+      "question": "Seragam harus bebas dari rambut atau serpihan ya?",
+      "expected": "kebersihan_seragam",
+      "predicted": "kebersihan_seragam",
+      "confidence": 0.11649276984751819,
+      "type": "similar",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+
+================================================================================
+LAPORAN EVALUASI AKURASI CHATBOT
+Chatbot Panduan Pencucian Seragam Produksi
+Universitas Pamulang - UAS Data Mining
+================================================================================
+
+INFORMASI MODEL:
+- Algoritma: Multinomial Naive Bayes
+- Feature Extraction: TF-IDF Vectorization
+- Preprocessing: Lowercasing, Punctuation Removal, Tokenization, Lemmatization
+- Jumlah Intent/Categories: 19
+- Jumlah Training Samples: 71
+
+DATASET EVALUASI:
+- Total Test Questions: 32
+- Exact Match Questions: 15
+- Similar/Paraphrased Questions: 17
+
+================================================================================
+HASIL EVALUASI AKURASI
+================================================================================
+
+OVERALL METRICS:
+- Accuracy:  68.75%
+- Precision: 68.57%
+- Recall:    68.75%
+- F1-Score:  64.79%
+
+METRICS BY QUESTION TYPE:
+- Exact Match Questions:    80.00% (12/15 correct)
+- Similar Questions:        58.82% (10/17 correct)
+
+================================================================================
+ANALISIS HASIL
+================================================================================
+
+1. PREPROCESSING DATA (20%)
+   ✓ Case Folding: Implemented (text.lower())
+   ✓ Punctuation Removal: Implemented (str.maketrans)
+   ✓ Tokenization: Implemented (nltk.word_tokenize)
+   ✓ Lemmatization: Implemented (WordNetLemmatizer)
+
+2. ALGORITMA / LOGIKA (40%)
+   ✓ Supervised Learning: Multinomial Naive Bayes
+   ✓ Feature Extraction: TF-IDF with unigram & bigram
+   ✓ Train-Test Split: 90-10 split
+   ✓ Model Persistence: Saved with pickle
+
+3. AKURASI RESPON (30%)
+   • Exact Match: 80.00%
+     • NEEDS IMPROVEMENT
+   
+   • Similar Questions: 58.82%
+     • NEEDS IMPROVEMENT
+
+4. KREATIVITAS & INTERFACE (10%)
+   ✓ Modern web dashboard with chat interface
+   ✓ Conversation looping (continuous chat)
+   ✓ Quick question buttons
+   ✓ Accuracy metrics visualization
+
+================================================================================
+KESIMPULAN
+================================================================================
+
+Model Naive Bayes berhasil dilatih dan dievaluasi dengan akurasi keseluruhan
+68.75%. Model mampu mengenali intent dari pertanyaan user dengan baik,
+terutama untuk pertanyaan yang mirip dengan data training (exact match).
+
+Untuk pertanyaan yang diparafrasekan atau menggunakan kalimat berbeda, model
+tetap dapat mengenali intent meskipun dengan confidence yang bervariasi.
+
+Hasil evaluasi menunjukkan bahwa implementasi sudah memenuhi kriteria UAS:
+1. Preprocessing lengkap ✓
+2. Supervised learning terimplementasi ✓
+3. Akurasi dapat diukur dan divisualisasikan ✓
+4. Dashboard interaktif tersedia ✓
+
+================================================================================

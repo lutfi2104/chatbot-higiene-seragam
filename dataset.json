@@ -1,0 +1,233 @@
+[
+  {
+    "tag": "air_bersih",
+    "patterns": [
+      "Air apa yang digunakan untuk mencuci?",
+      "Jenis air untuk mencuci seragam?",
+      "Air PAM atau sumur?",
+      "Air apa yang boleh dipakai?"
+    ],
+    "responses": [
+      "Air bersih yang digunakan adalah air PAM atau air sumur yang tidak berbau dan tidak berwarna bening."
+    ]
+  },
+  {
+    "tag": "deterjen",
+    "patterns": [
+      "Deterjen apa yang digunakan?",
+      "Sabun apa untuk mencuci seragam?",
+      "Boleh pakai deterjen apa?",
+      "Jenis deterjen yang dipakai?"
+    ],
+    "responses": [
+      "Deterjen yang digunakan adalah deterjen rumah tangga biasa."
+    ]
+  },
+  {
+    "tag": "larangan_pewangi",
+    "patterns": [
+      "Boleh pakai pewangi?",
+      "Apakah diperbolehkan menggunakan pelembut?",
+      "Boleh tidak pakai parfum?",
+      "Pewangi boleh digunakan?"
+    ],
+    "responses": [
+      "Dilarang menggunakan pewangi, pelembut, pelican atau parfum saat mencuci seragam."
+    ]
+  },
+  {
+    "tag": "wadah_cuci",
+    "patterns": [
+      "Pakai wadah apa untuk mencuci?",
+      "Ember atau baskom?",
+      "Wadah apa yang digunakan?",
+      "Tempat mencuci seragam?"
+    ],
+    "responses": [
+      "Gunakan wadah terpisah seperti ember atau baskom untuk mencuci seragam."
+    ]
+  },
+  {
+    "tag": "jangan_campur",
+    "patterns": [
+      "Boleh dicampur dengan pakaian lain?",
+      "Apakah bisa dicampur pakaian luar?",
+      "Seragam dicampur dengan baju lain?",
+      "Boleh cuci bareng baju lain?"
+    ],
+    "responses": [
+      "Seragam tidak boleh dicampur dengan pakaian luar atau pakaian kotor lainnya saat dicuci."
+    ]
+  },
+  {
+    "tag": "jemuran",
+    "patterns": [
+      "Jemuran seperti apa?",
+      "Bagaimana cara menjemur?",
+      "Dimana menjemur seragam?",
+      "Boleh jemur di lantai?"
+    ],
+    "responses": [
+      "Gunakan jemuran bersih dan hindari menjemur di lantai, tanah atau tempat berdebu."
+    ]
+  },
+  {
+    "tag": "pisahkan_seragam",
+    "patterns": [
+      "Apakah seragam harus dipisahkan?",
+      "Pisahkan dari pakaian lain?",
+      "Seragam kotor harus dipisah?",
+      "Cara memisahkan seragam?"
+    ],
+    "responses": [
+      "Pisahkan seragam kotor dari pakaian lain sejak di rumah."
+    ]
+  },
+  {
+    "tag": "perendaman",
+    "patterns": [
+      "Berapa lama rendam seragam?",
+      "Lama perendaman berapa menit?",
+      "Rendam seragam berapa lama?",
+      "Proses perendaman?"
+    ],
+    "responses": [
+      "Rendam seragam dalam air bersih dan deterjen selama 15 sampai 30 menit."
+    ]
+  },
+  {
+    "tag": "cara_gosok",
+    "patterns": [
+      "Bagaimana cara menggosok?",
+      "Bagian mana yang harus digosok?",
+      "Cara menggosok seragam?",
+      "Gosok bagian apa saja?"
+    ],
+    "responses": [
+      "Gosok dengan tangan pada bagian yang kotor seperti kerah, lengan dan dada."
+    ]
+  },
+  {
+    "tag": "bilasan",
+    "patterns": [
+      "Bagaimana cara membilas?",
+      "Bilas sampai kapan?",
+      "Cara bilas seragam?",
+      "Berapa kali bilas?"
+    ],
+    "responses": [
+      "Bilas seragam hingga tidak ada sisa sabun."
+    ]
+  },
+  {
+    "tag": "penjemuran",
+    "patterns": [
+      "Bagaimana cara menjemur yang benar?",
+      "Jemur di matahari atau teduh?",
+      "Cara penjemuran seragam?",
+      "Jemur di mana?"
+    ],
+    "responses": [
+      "Peras air berlebih lalu jemur di tempat terbuka dan terkena sinar matahari langsung. Sinar UV alami membantu mengurangi mikroba pada seragam."
+    ]
+  },
+  {
+    "tag": "penyimpanan",
+    "patterns": [
+      "Bagaimana cara menyimpan seragam?",
+      "Simpan dalam apa?",
+      "Cara penyimpanan seragam?",
+      "Dimana menyimpan seragam kering?"
+    ],
+    "responses": [
+      "Setelah kering sempurna dilipat rapi dan disimpan dalam kantong plastik bersih kering atau tas khusus pakaian."
+    ]
+  },
+  {
+    "tag": "air_panas",
+    "patterns": [
+      "Apakah harus pakai air panas?",
+      "Boleh pakai disinfektan?",
+      "Wajib air panas tidak?",
+      "Perlu air panas atau disinfektan?"
+    ],
+    "responses": [
+      "Tidak diwajibkan menggunakan air panas atau disinfektan untuk mencuci seragam."
+    ]
+  },
+  {
+    "tag": "setrika",
+    "patterns": [
+      "Apakah harus disetrika?",
+      "Boleh menyetrika seragam?",
+      "Perlu setrika tidak?",
+      "Seragam disetrika?"
+    ],
+    "responses": [
+      "Tidak disarankan untuk menyetrika seragam. Fokus pada kebersihan fisik yaitu tidak ada noda, bau dan debu serta pengeringan penuh."
+    ]
+  },
+  {
+    "tag": "bawa_ke_pabrik",
+    "patterns": [
+      "Bagaimana cara membawa ke pabrik?",
+      "Pakai apa membawa seragam?",
+      "Cara membawa seragam ke pabrik?",
+      "Bawa seragam pakai apa?"
+    ],
+    "responses": [
+      "Seragam harus disimpan terpisah dari pakaian pribadi saat dibawa ke pabrik. Gunakan plastik atau tas khusus yang bersih dan tidak berbau dan noda untuk membawa seragam."
+    ]
+  },
+  {
+    "tag": "kondisi_bawa",
+    "patterns": [
+      "Boleh membawa seragam basah?",
+      "Seragam harus kering saat dibawa?",
+      "Kondisi seragam saat dibawa?",
+      "Boleh bawa seragam lembab?"
+    ],
+    "responses": [
+      "Seragam tidak boleh dibawa dalam keadaan lembab atau basah. Pastikan seragam tidak ada noda, bau atau kelembapan saat dibawa ke pabrik."
+    ]
+  },
+  {
+    "tag": "kebersihan_seragam",
+    "patterns": [
+      "Apakah seragam harus bersih dari rambut?",
+      "Boleh ada benda asing?",
+      "Seragam tidak boleh ada apa?",
+      "Harus bebas dari apa saja?"
+    ],
+    "responses": [
+      "Pastikan seragam tidak ada rambut, serpihan atau benda asing yang menempel. Seragam harus dalam kondisi utuh tidak sobek dan kancing tidak lepas."
+    ]
+  },
+  {
+    "tag": "salam",
+    "patterns": [
+      "Halo",
+      "Hi",
+      "Hai",
+      "Selamat pagi",
+      "Pagi",
+      "Siang",
+      "Sore"
+    ],
+    "responses": [
+      "Halo! Selamat datang di layanan asisten panduan pencucian seragam produksi. Ada yang bisa saya bantu?"
+    ]
+  },
+  {
+    "tag": "terima_kasih",
+    "patterns": [
+      "Terima kasih",
+      "Makasih",
+      "Thanks",
+      "Thank you"
+    ],
+    "responses": [
+      "Sama-sama! Senang bisa membantu Anda. 😊"
+    ]
+  }
+]
